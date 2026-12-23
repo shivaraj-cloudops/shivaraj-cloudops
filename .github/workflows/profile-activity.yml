@@ -1,0 +1,65 @@
+name: Refresh contribution animation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * 0'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-activity.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate animations from public contribution history
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: shivarajknr1997-hub
+          outputs: |
+            dist/contributions-light.svg?palette=github-light&color_snake=#245a9c
+            dist/contributions-dark.svg?palette=github-dark&color_snake=#79b6f1
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save generated SVGs
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: contribution-svg
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the dedicated activity branch
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: profile-activity
+      - name: Retrieve generated SVGs
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: contribution-svg
+          path: assets/activity
+      - name: Publish changed SVGs only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity/contributions-light.svg assets/activity/contributions-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh profile activity animation"
+            git push origin HEAD:profile-activity
+          fi
