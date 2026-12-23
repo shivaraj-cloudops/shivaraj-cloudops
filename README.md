@@ -62,7 +62,7 @@ AWS · Azure · Terraform · CloudFormation · Ansible · Docker · Kubernetes �
   <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt="GitHub"/>
   <img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" width="48" height="48" alt="GitHub Actions"/>
   <img src="https://skillicons.dev/icons?i=jenkins&amp;theme=dark" width="48" height="48" alt="Jenkins"/>
-  <img src="https://skillicons.dev/icons?i=argocd&amp;theme=dark" width="48" height="48" alt="Argo CD"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/argocd/argocd-original.svg" width="48" height="48" alt="Argo CD"/>
   <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" width="48" height="48" alt="Linux"/>
   <img src="https://skillicons.dev/icons?i=bash&amp;theme=dark" width="48" height="48" alt="Bash"/>
   <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" width="48" height="48" alt="Python"/>
