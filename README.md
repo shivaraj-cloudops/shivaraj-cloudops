@@ -30,7 +30,7 @@ I am **Shivaraj Konnur**, a Cloud & DevOps Engineer focused on secure cloud infr
 
 ## 📌 Career snapshot
 
-<table width="100%">
+<table align="center">
   <tr>
     <td width="33%" align="center"><h2>4 years</h2><strong>Professional experience</strong></td>
     <td width="33%" align="center"><h2>AWS + Azure</h2><strong>Cloud platforms</strong></td>
@@ -44,37 +44,47 @@ I am **Shivaraj Konnur**, a Cloud & DevOps Engineer focused on secure cloud infr
 
 **Cloud, Infrastructure as Code & Containers**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,azure,terraform,ansible,docker,kubernetes&amp;theme=dark"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,azure,terraform,ansible,docker,kubernetes&amp;theme=light"/>
-  <img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible,docker,kubernetes&amp;theme=dark" alt="AWS, Azure, Terraform, Ansible, Docker, Kubernetes"/>
-</picture>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws&amp;theme=dark" width="48" height="48" alt="AWS"/>
+  <img src="https://skillicons.dev/icons?i=azure&amp;theme=dark" width="48" height="48" alt="Azure"/>
+  <img src="https://skillicons.dev/icons?i=terraform&amp;theme=dark" width="48" height="48" alt="Terraform"/>
+  <img src="https://skillicons.dev/icons?i=ansible&amp;theme=dark" width="48" height="48" alt="Ansible"/>
+  <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="48" height="48" alt="Docker"/>
+  <img src="https://skillicons.dev/icons?i=kubernetes&amp;theme=dark" width="48" height="48" alt="Kubernetes"/>
+</p>
 
 AWS · Azure · Terraform · CloudFormation · Ansible · Docker · Kubernetes · Helm
 
 **CI/CD, GitOps & Automation**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,jenkins,argocd,linux,bash,py&amp;theme=dark"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,jenkins,argocd,linux,bash,py&amp;theme=light"/>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,jenkins,argocd,linux,bash,py&amp;theme=dark" alt="Git, GitHub, GitHub Actions, Jenkins, Argo CD, Linux, Bash, Python"/>
-</picture>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" height="48" alt="Git"/>
+  <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" width="48" height="48" alt="GitHub Actions"/>
+  <img src="https://skillicons.dev/icons?i=jenkins&amp;theme=dark" width="48" height="48" alt="Jenkins"/>
+  <img src="https://skillicons.dev/icons?i=argocd&amp;theme=dark" width="48" height="48" alt="Argo CD"/>
+  <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" width="48" height="48" alt="Linux"/>
+  <img src="https://skillicons.dev/icons?i=bash&amp;theme=dark" width="48" height="48" alt="Bash"/>
+  <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" width="48" height="48" alt="Python"/>
+</p>
 
 Git · GitHub Actions · Jenkins · Argo CD · Linux · Bash · Python
 
 **Observability, Security & Operations**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=prometheus,grafana,nginx&amp;theme=dark"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=prometheus,grafana,nginx&amp;theme=light"/>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,nginx&amp;theme=dark" alt="Prometheus, Grafana, NGINX"/>
-</picture>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=prometheus&amp;theme=dark" width="48" height="48" alt="Prometheus"/>
+  <img src="https://skillicons.dev/icons?i=grafana&amp;theme=dark" width="48" height="48" alt="Grafana"/>
+  <img src="https://skillicons.dev/icons?i=nginx&amp;theme=dark" width="48" height="48" alt="NGINX"/>
+</p>
 
+<p align="center">
 <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&amp;logo=helm&amp;logoColor=white" alt="Helm"/>
 <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&amp;logo=trivy&amp;logoColor=white" alt="Trivy"/>
 <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&amp;logo=sonarqube&amp;logoColor=white" alt="SonarQube"/>
 <img src="https://img.shields.io/badge/HashiCorp%20Vault-222222?style=flat-square&amp;logo=vault&amp;logoColor=white" alt="HashiCorp Vault"/>
 <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&amp;logo=opentelemetry&amp;logoColor=white" alt="OpenTelemetry"/>
+</p>
 
 Prometheus · Grafana · OpenTelemetry · NGINX · DevSecOps · Incident Response · FinOps
 
@@ -130,7 +140,7 @@ Infrastructure as Code → CI/CD → GitOps → Observability
 
 *Generated from public contribution history; refreshed weekly via [GitHub Actions](https://github.com/shivarajknr1997-hub/shivarajknr1997-hub/actions/workflows/profile-activity.yml).*
 
-[Explore my GitHub contribution history](https://github.com/shivarajknr1997-hub#contribution-activity) · [Browse repositories](https://github.com/shivarajknr1997-hub?tab=repositories)
+[Explore my GitHub contribution history](https://github.com/shivarajknr1997-hub#js-contribution-activity) · [Browse repositories](https://github.com/shivarajknr1997-hub?tab=repositories)
 
 ## 🤝 Work with me
 
