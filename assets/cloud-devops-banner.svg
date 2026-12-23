@@ -1,6 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Shivaraj Konnur — Cloud &amp; DevOps Engineer</title><desc id="desc">Cloud engineering, infrastructure as code, continuous delivery and reliability.</desc>
-<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101f3a"/><stop offset="1" stop-color="#050b19"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#6184bb" stroke-opacity=".12"/></pattern></defs>
-<rect width="1200" height="300" rx="20" fill="url(#bg)"/><rect width="1200" height="300" rx="20" fill="url(#grid)"/><rect x="32" y="32" width="5" height="236" rx="2.5" fill="#f15a62"/>
-<g font-family="system-ui,Segoe UI,Arial,sans-serif"><text x="60" y="75" fill="#9cc2ff" font-size="22" font-weight="600" letter-spacing="3">CLOUD ENGINEERING • INDIA</text><text x="57" y="145" fill="#f7faff" font-size="60" font-weight="700">Shivaraj Konnur</text><text x="60" y="194" fill="#cbdcf2" font-size="34" font-weight="500">Cloud &amp; DevOps Engineer</text><text x="60" y="248" fill="#9cc0e4" font-size="20">AWS / Azure · Kubernetes · Terraform · GitOps · DevSecOps</text></g>
-<g transform="translate(965 148)" fill="none" stroke="#9cc2ff" stroke-width="2"><circle r="100" stroke-opacity=".24"/><circle r="73" stroke-opacity=".16"/><path d="M0 -78V-37M78 0H37M0 78V37M-78 0H-37" stroke-opacity=".8"/><path d="M-22 -32H22L38 0 22 32H-22L-38 0Z" fill="#24436e" stroke="#a6cdff"/><path d="M-13 0l8 8 18-18" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g fill="#e9f2ff"><rect x="-19" y="-100" width="38" height="23" rx="5"/><rect x="78" y="-18" width="38" height="36" rx="5"/><rect x="-19" y="78" width="38" height="23" rx="5"/><rect x="-116" y="-18" width="38" height="36" rx="5"/></g><g stroke="#194478" stroke-width="3"><path d="M-9-89H9M88 -7H106M88 3H106M-9 89H9M-106 -6H-88M-106 4H-88"/></g><circle cx="76" cy="-76" r="4" fill="#f15a62" stroke="none"/><circle cx="-76" cy="76" r="4" fill="#f15a62" stroke="none"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Shivaraj Konnur | Cloud and DevOps Engineer</title>
+<desc id="desc">Professional engineering banner with a cloud delivery architecture diagram, India and remote roles.</desc>
+<defs>
+ <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172d4c"/><stop offset=".65" stop-color="#0b1628"/><stop offset="1" stop-color="#081120"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#4b8ee9" stop-opacity=".22"/><stop offset="1" stop-color="#4b8ee9" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#9abce6" opacity=".18"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="328" rx="21" fill="url(#background)" stroke="#45648b" stroke-opacity=".65"/>
+<rect x="1" y="1" width="1198" height="328" rx="21" fill="url(#dots)"/>
+<ellipse cx="961" cy="145" rx="230" ry="155" fill="url(#glow)"/>
+<path d="M40 35H151" stroke="#ed6570" stroke-width="4" stroke-linecap="round"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+ <text x="40" y="67" font-size="18" font-weight="650" letter-spacing="2.2" fill="#9cbae0">CLOUD INFRASTRUCTURE / PLATFORM ENGINEERING</text>
+ <text x="37" y="130" font-size="61" font-weight="750" letter-spacing="-1.7" fill="#f5f8ff">Shivaraj Konnur</text>
+ <text x="40" y="177" font-size="34" font-weight="550" fill="#c5dfff">Cloud &amp; DevOps Engineer</text>
+ <text x="41" y="218" font-size="23" fill="#acc0da">Automate infrastructure. Deliver securely. Operate reliably.</text>
+ <g transform="translate(40 262)">
+  <rect width="253" height="39" rx="8" fill="#1f3c37" stroke="#50978a" stroke-opacity=".7"/>
+  <circle cx="18" cy="19.5" r="5.5" fill="#91ddbd"/>
+  <text x="32" y="25" font-size="17" font-weight="700" fill="#cbf6e5">OPEN TO OPPORTUNITIES</text>
+  <path d="M272 9V29" stroke="#6c89a8"/>
+  <text x="290" y="25" font-size="18" font-weight="500" fill="#b6c9df">India · Remote</text>
+ </g>
+ <g transform="translate(800 37)">
+  <rect width="360" height="258" rx="14" fill="#071222" stroke="#375575"/>
+  <text x="20" y="30" font-size="13.5" font-weight="600" letter-spacing="2" fill="#a9c3df">DELIVERY &amp; RELIABILITY</text>
+  <g fill="none" stroke="#719ac7" stroke-width="1.6">
+   <path d="M97 96V116Q97 126 107 126H180"/>
+   <path d="M263 96V116Q263 126 253 126H180"/>
+   <path d="M180 126V149"/>
+   <path d="M180 185V202M180 202H87V213M180 202H273V213"/>
+  </g>
+  <g fill="#122843" stroke="#456a9c">
+   <rect x="20" y="47" width="154" height="49" rx="8"/>
+   <rect x="186" y="47" width="154" height="49" rx="8"/>
+   <rect x="106" y="145" width="148" height="42" rx="8" fill="#153e55" stroke="#6caccd"/>
+   <rect x="20" y="212" width="134" height="29" rx="6"/>
+   <rect x="206" y="212" width="134" height="29" rx="6"/>
+  </g>
+  <g font-size="14" font-weight="650" fill="#e0edff" text-anchor="middle">
+   <text x="97" y="66">INFRASTRUCTURE</text><text x="97" y="83" font-size="12" font-weight="400" fill="#9bb8d9">Terraform / Cloud</text>
+   <text x="263" y="66">CI/CD + GITOPS</text><text x="263" y="83" font-size="12" font-weight="400" fill="#9bb8d9">Build / Test / Deploy</text>
+   <text x="180" y="171">KUBERNETES</text>
+   <text x="87" y="231" font-size="12">SECURITY</text><text x="273" y="231" font-size="12">OBSERVABILITY</text>
+  </g>
+  <circle cx="180" cy="126" r="4" fill="#f2767f"/>
+  <circle cx="180" cy="202" r="3.5" fill="#7dc6db"/>
+ </g>
+</g>
+</svg>
