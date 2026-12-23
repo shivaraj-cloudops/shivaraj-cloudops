@@ -1,64 +1,77 @@
 <div align="center">
-  <img src="assets/cloud-devops-banner.svg" alt="Shivaraj Konnur — Cloud and DevOps Engineer" width="100%"/>
-  <p><strong>Designing secure, automated and reliable cloud systems.</strong></p>
+  <img src="assets/cloud-devops-banner.svg" alt="Shivaraj Konnur — Cloud and DevOps Engineer, open to opportunities in India and remote teams" width="100%"/>
+  <p><strong>Cloud Engineering · DevOps · SRE · Platform Engineering · DevSecOps</strong></p>
   <p>
-    <a href="https://shivarajkonnur.in/">Engineering portfolio</a> ·
-    <a href="https://linkedin.com/in/shivarajkonnur1997">LinkedIn</a> ·
-    <a href="https://github.com/shivarajknr1997-hub/final">Portfolio source</a>
+    <a href="https://shivarajkonnur.in/"><strong>Engineering Portfolio</strong></a> &nbsp;·&nbsp;
+    <a href="https://github.com/shivarajknr1997-hub/final/blob/main/Nexus_Portfolio/site/Shivaraj_Konnur_Resume.pdf"><strong>Résumé (PDF)</strong></a> &nbsp;·&nbsp;
+    <a href="https://linkedin.com/in/shivarajkonnur1997"><strong>LinkedIn</strong></a>
   </p>
 </div>
 
 ## About me
 
-I am a Cloud & DevOps Engineer with four years of experience, focused on infrastructure automation, container platforms, software delivery, security and system reliability.
+I am a **Cloud & DevOps Engineer with four years of experience**, focused on automating infrastructure, modernizing software delivery, securing cloud environments, and improving system reliability.
 
-**Currently open to Cloud Engineering, DevOps, Site Reliability Engineering (SRE) and Platform Engineering opportunities in India and remote teams.**
+- **Cloud:** AWS and Azure
+- **Engineering:** Infrastructure as Code, container orchestration, CI/CD, GitOps, DevSecOps and observability
+- **Open to:** Cloud Engineer, DevOps Engineer, Site Reliability Engineer (SRE), Platform Engineer and DevSecOps roles
+- **Location:** India · Open to remote opportunities
 
-## Engineering focus
+## Featured engineering portfolio
 
-| Domain | Technologies & practices |
+Explore the [engineering portfolio source](https://github.com/shivarajknr1997-hub/final), my [case-study collection](https://github.com/shivarajknr1997-hub/final/tree/main/Nexus_Portfolio/site/case-studies), and the following documented engineering scenarios.
+
+| Case study | Engineering focus |
 | :--- | :--- |
-| Cloud infrastructure | AWS, Azure, IAM, VPC, compute, databases |
-| Infrastructure as code | Terraform, modular provisioning, environment management |
-| Containers & orchestration | Docker, Kubernetes, Amazon EKS |
-| CI/CD & GitOps | Git, GitHub, Jenkins, Argo CD, automated deployments |
-| Security & reliability | DevSecOps, least privilege, monitoring, incident response |
-| Operations | Linux, Bash, troubleshooting, observability, cost awareness |
+| [AWS infrastructure automation](https://shivarajkonnur.in/case-studies/aws-infrastructure-automation/) | Infrastructure as Code, repeatable provisioning and operability |
+| [AWS EKS, DevSecOps & GitOps](https://shivarajkonnur.in/projects/aws-eks-devsecops-gitops/) | Container platforms, secure delivery and declarative deployment |
+| [Zero-downtime microservices delivery](https://shivarajkonnur.in/case-studies/zero-downtime-microservices/) | Deployment strategies, health checks and rollback |
+| [Observability & incident response](https://shivarajkonnur.in/case-studies/observability-incident-response/) | Monitoring, troubleshooting and operational reliability |
+| [Cloud cost & FinOps](https://shivarajkonnur.in/case-studies/cloud-cost-finops/) | Cost visibility, resource optimization and governance |
 
-## Engineering workflow
+*These are portfolio case-study write-ups and reference scenarios, not a claim that client infrastructure or production code is publicly available.*
+
+## Technical toolkit
+
+| Engineering domain | Technologies & practices |
+| :--- | :--- |
+| **Cloud platforms** | AWS, Azure, IAM, networking, compute, storage |
+| **Infrastructure as Code** | Terraform, reusable modules, environment management |
+| **Containers & orchestration** | Docker, Kubernetes, Amazon EKS, Helm |
+| **Continuous delivery** | Git, GitHub, Jenkins, CI/CD, Argo CD, GitOps |
+| **Security & reliability** | DevSecOps, least privilege, security checks, rollback, incident response |
+| **Operations & automation** | Linux, Bash, monitoring, observability, troubleshooting |
+| **Cloud efficiency** | Resource optimization, cost awareness, FinOps |
+
+## Cloud delivery lifecycle
 
 ```mermaid
 flowchart LR
-    A[Source control] --> B[Build and test]
-    B --> C[Security checks]
-    C --> D[Image registry]
-    D --> E[GitOps deploy]
-    E --> F[Cloud platform]
-    F --> G[Observe and respond]
-    G -. feedback .-> A
+    A["Plan & provision"] --> B["Build & validate"]
+    B --> C["Deploy & verify"]
+    C --> D["Observe & improve"]
+    D -. Feedback .-> A
 ```
 
-*Reference delivery workflow: from a code change to a monitored cloud deployment.*
+**Infrastructure → CI/CD → GitOps → Observability.** A reference workflow designed around repeatability, deployment safety and continuous improvement.
 
-## Featured work
+## Selected reference repositories
 
-| Repository | What to explore |
+These public forks are preserved from my earlier GitHub account for technical reference. Original authorship and upstream attribution remain intact.
+
+| Repository | Contents |
 | :--- | :--- |
-| [Engineering portfolio](https://github.com/shivarajknr1997-hub/final) | Website source, engineering projects, technical expertise and documented case studies |
-| [Corporate portfolio V14.3](https://github.com/shivarajknr1997-hub/website-V14) | Archived portfolio package, including technology logos and responsive design |
-| [Engineering case studies](https://github.com/shivarajknr1997-hub/final/tree/main/Nexus_Portfolio/site/case-studies) | Reference material covering infrastructure automation, delivery, security, observability and FinOps |
+| [AWS DevOps projects](https://github.com/shivarajknr1997-hub/AWS_DevOps_Projects) | Docker, Jenkins CI/CD, AWS S3, CloudFront and Route 53 examples |
+| [Java web application delivery](https://github.com/shivarajknr1997-hub/java-web-app-docker) | Maven, Dockerfile, Jenkins pipelines, Helm and Kubernetes manifests |
+| [Kubernetes deployment](https://github.com/shivarajknr1997-hub/shivarajkonnur297.kubernetes) | Jenkinsfile, Deployment and Service manifests |
+| [Spring Boot REST](https://github.com/shivarajknr1997-hub/SpringBoot-Rest) | Java, Maven and Spring Boot application reference |
+| [Containerized web application](https://github.com/shivarajknr1997-hub/reddit-clone-k8s-ingress) | Next.js application source and Dockerfile |
 
-### Selected case-study topics
+[Browse all repositories](https://github.com/shivarajknr1997-hub?tab=repositories) · [Archived portfolio V14](https://github.com/shivarajknr1997-hub/website-V14)
 
-- [Enterprise AWS infrastructure automation](https://shivarajkonnur.in/case-studies/aws-infrastructure-automation/)
-- [Enterprise DevSecOps and GitOps infrastructure on AWS EKS](https://shivarajkonnur.in/projects/aws-eks-devsecops-gitops/)
-- [Zero-downtime microservices delivery](https://shivarajkonnur.in/case-studies/zero-downtime-microservices/)
-- [Centralized observability and incident response](https://shivarajkonnur.in/case-studies/observability-incident-response/)
+## Let's connect
 
-These are portfolio write-ups and reference workflows; individual repositories do not necessarily contain the corresponding deployable infrastructure code.
+I’m interested in teams building secure cloud platforms, automated delivery pipelines and reliable systems.
 
-## Connect
+**[View my résumé](https://github.com/shivarajknr1997-hub/final/blob/main/Nexus_Portfolio/site/Shivaraj_Konnur_Resume.pdf) · [Explore my portfolio](https://shivarajkonnur.in/) · [Connect on LinkedIn](https://linkedin.com/in/shivarajkonnur1997)**
 
-If you are building cloud platforms, automating delivery, or hiring for DevOps and reliability roles, let's connect through my [LinkedIn profile](https://linkedin.com/in/shivarajkonnur1997) or [engineering portfolio](https://shivarajkonnur.in/).
-
-<p align="center"><strong>Automate thoughtfully. Ship safely. Operate reliably.</strong></p>
