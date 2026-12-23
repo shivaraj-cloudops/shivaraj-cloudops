@@ -120,6 +120,16 @@ Infrastructure as Code → CI/CD → GitOps → Observability
 
 ## 📊 GitHub activity
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivarajknr1997-hub/shivarajknr1997-hub/profile-activity/assets/activity/contributions-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shivarajknr1997-hub/shivarajknr1997-hub/profile-activity/assets/activity/contributions-light.svg"/>
+    <img src="https://raw.githubusercontent.com/shivarajknr1997-hub/shivarajknr1997-hub/profile-activity/assets/activity/contributions-light.svg" alt="Animated visualization of my actual GitHub contribution calendar" width="100%"/>
+  </picture>
+</div>
+
+*Generated from public contribution history; refreshed weekly via [GitHub Actions](https://github.com/shivarajknr1997-hub/shivarajknr1997-hub/actions/workflows/profile-activity.yml).*
+
 [Explore my GitHub contribution history](https://github.com/shivarajknr1997-hub#contribution-activity) · [Browse repositories](https://github.com/shivarajknr1997-hub?tab=repositories)
 
 ## 🤝 Work with me
