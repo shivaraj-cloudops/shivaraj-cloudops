@@ -4,7 +4,7 @@
   <p>
     <a href="https://shivarajkonnur.in/"><strong>Engineering Portfolio</strong></a> &nbsp;·&nbsp;
     <a href="https://github.com/shivarajknr1997-hub/final/blob/main/Nexus_Portfolio/site/Shivaraj_Konnur_Resume.pdf"><strong>Résumé (PDF)</strong></a> &nbsp;·&nbsp;
-    <a href="https://linkedin.com/in/shivarajkonnur1997"><strong>LinkedIn</strong></a>
+    <a href="https://www.linkedin.com/in/shivaraj-konnur-49465135a/"><strong>LinkedIn</strong></a>
   </p>
 </div>
 
@@ -36,11 +36,11 @@ Explore the [engineering portfolio source](https://github.com/shivarajknr1997-hu
 | Engineering domain | Technologies & practices |
 | :--- | :--- |
 | **Cloud platforms** | AWS, Azure, IAM, networking, compute, storage |
-| **Infrastructure as Code** | Terraform, reusable modules, environment management |
+| **Infrastructure as Code** | Terraform, AWS CloudFormation, Ansible, reusable modules |
 | **Containers & orchestration** | Docker, Kubernetes, Amazon EKS, Helm |
-| **Continuous delivery** | Git, GitHub, Jenkins, CI/CD, Argo CD, GitOps |
-| **Security & reliability** | DevSecOps, least privilege, security checks, rollback, incident response |
-| **Operations & automation** | Linux, Bash, monitoring, observability, troubleshooting |
+| **Continuous delivery** | Git, GitHub Actions, Jenkins, CI/CD, Argo CD, GitOps |
+| **Security & reliability** | DevSecOps, Trivy, SonarQube, HashiCorp Vault, least privilege |
+| **Operations & automation** | Linux, Bash, Python, Prometheus, Grafana, OpenTelemetry, incident response |
 | **Cloud efficiency** | Resource optimization, cost awareness, FinOps |
 
 ## Cloud delivery lifecycle
@@ -73,5 +73,5 @@ These public forks are preserved from my earlier GitHub account for technical re
 
 I’m interested in teams building secure cloud platforms, automated delivery pipelines and reliable systems.
 
-**[View my résumé](https://github.com/shivarajknr1997-hub/final/blob/main/Nexus_Portfolio/site/Shivaraj_Konnur_Resume.pdf) · [Explore my portfolio](https://shivarajkonnur.in/) · [Connect on LinkedIn](https://linkedin.com/in/shivarajkonnur1997)**
+**[View my résumé](https://github.com/shivarajknr1997-hub/final/blob/main/Nexus_Portfolio/site/Shivaraj_Konnur_Resume.pdf) · [Explore my portfolio](https://shivarajkonnur.in/) · [Connect on LinkedIn](https://www.linkedin.com/in/shivaraj-konnur-49465135a/)**
 
