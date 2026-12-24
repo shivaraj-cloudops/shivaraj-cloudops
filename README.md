@@ -11,7 +11,7 @@
 <p>
   <a href="https://shivarajkonnur.in/"><img src="https://img.shields.io/badge/Portfolio-142E4C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Engineering portfolio"/></a>
   <a href="https://github.com/shivaraj-cloudops/final/blob/main/Nexus_Portfolio/site/Shivaraj_Konnur_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-B74550?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Résumé PDF"/></a>
-  <a href="https://www.linkedin.com/in/shivaraj-konnur-49465135a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/shivaraj-cloudops/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/shivaraj-cloudops?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories"/></a>
 </p>
 
@@ -214,7 +214,7 @@ Interested in secure cloud infrastructure, modern CI/CD, cloud-native platforms 
 <div align="center">
 
 <a href="https://github.com/shivaraj-cloudops/final/blob/main/Nexus_Portfolio/site/Shivaraj_Konnur_Resume.pdf"><img src="https://img.shields.io/badge/View%20Resume-B74550?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Résumé PDF"/></a>
-<a href="https://www.linkedin.com/in/shivaraj-konnur-49465135a/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/shivaraj-cloudops/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
 <a href="https://shivarajkonnur.in/"><img src="https://img.shields.io/badge/Engineering%20Portfolio-142E4C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"/></a>
 
 </div>
