@@ -116,17 +116,59 @@ flowchart LR
 
 Infrastructure as Code → CI/CD → GitOps → Observability
 
-## 💻 Selected reference repositories
+## 🗂️ Repository directory
 
-| Repository | Scope |
-| :--- | :--- |
-| [AWS DevOps projects](https://github.com/shivarajknr1997-hub/AWS_DevOps_Projects) | Jenkins CI/CD, Docker, AWS S3, CloudFront, Route 53 |
-| [Java web application delivery](https://github.com/shivarajknr1997-hub/java-web-app-docker) | Maven, Docker, Helm, Jenkins and Kubernetes manifests |
-| [Kubernetes deployment](https://github.com/shivarajknr1997-hub/shivarajkonnur297.kubernetes) | Jenkinsfile, Kubernetes Deployment and Service manifests |
-| [Spring Boot REST](https://github.com/shivarajknr1997-hub/SpringBoot-Rest) | Java, Maven and Spring Boot application reference |
-| [Containerized web application](https://github.com/shivarajknr1997-hub/reddit-clone-k8s-ingress) | Next.js application source and Dockerfile |
+Start here to understand **what each repository contains, why it exists, and which engineering area it demonstrates**. Every linked repository has an overview, file guide or clearly documented scope and limitations.
 
-*These reference repositories are restored public forks from my earlier account; upstream attribution remains intact.*
+> **Project labels:** Reference and learning repositories preserve original upstream attribution and should not be confused with independently authored client software. Archived bundles and README-only placeholders are deliberately separated from application source.
+
+### Cloud, containers & CI/CD
+
+| Repository | What's inside | Why it matters |
+| :--- | :--- | :--- |
+| [**AWS DevOps Project Case Studies**](https://github.com/shivarajknr1997-hub/AWS_DevOps_Projects) | Two illustrated AWS deployment labs | Cloud deployment, Docker/Jenkins and CDN hosting |
+| [**Java Web Application Delivery**](https://github.com/shivarajknr1997-hub/java-web-app-docker) | Java WAR, Docker, Helm, Jenkins and manifests | End-to-end delivery and packaging reference |
+| [**Kubernetes Node Application Deployment**](https://github.com/shivarajknr1997-hub/shivarajkonnur297.kubernetes) | Deployment, Service and Jenkinsfile | Declarative application delivery |
+| [**Node.js TODO Application**](https://github.com/shivarajknr1997-hub/node-todo-cicd) | Express TODO app, tests, Compose and Jenkinsfile | CI/CD and container build practice |
+| [**Docker Image Engineering**](https://github.com/shivarajknr1997-hub/Dockerfiles) | Dockerfile variants and multi-stage examples | Image construction and container fundamentals |
+| [**Discussion Web App**](https://github.com/shivarajknr1997-hub/reddit-clone-k8s-ingress) | Next.js/Firebase app and Dockerfile | Web application containerization; manifests not included |
+| [**ROS & Docker**](https://github.com/shivarajknr1997-hub/ros_docker_demos) | Historical ROS container tutorials | Container networks and distributed components |
+
+### Application & build engineering
+
+| Repository | What's inside | Why it matters |
+| :--- | :--- | :--- |
+| [**Ekart**](https://github.com/shivarajknr1997-hub/Ekart) | Spring Boot shopping-cart demo | Java full-stack and deployment practice |
+| [**Spring Boot REST API**](https://github.com/shivarajknr1997-hub/SpringBoot-Rest) | Minimal REST import endpoint and Maven | API build, tests and service patterns |
+| [**Maven Build Profiles**](https://github.com/shivarajknr1997-hub/maven-profiles) | Profile-based Java WAR project | Environment-specific packaging |
+| [**Maven Multi-Module Enterprise Application**](https://github.com/shivarajknr1997-hub/maven-enterprise-application) | Web and EAR Maven modules | Multi-module enterprise builds |
+| [**Apache Ant**](https://github.com/shivarajknr1997-hub/ant-standalone-application) | Apache Ant Java build targets | Traditional repeatable build lifecycle |
+| [**Static Profile Website**](https://github.com/shivarajknr1997-hub/html) | Static profile template | Static web assets and local hosting |
+| [**Version Control Practice**](https://github.com/shivarajknr1997-hub/version-control-system) | Small Python addition script | Git practice with a simple source file |
+| [**PHP Blog Management System**](https://github.com/shivarajknr1997-hub/my-php-project) | Partial PHP/MySQL blog frontend | Application structure; missing database/includes |
+
+### Portfolio & release archives
+
+| Repository | What's inside | Why it matters |
+| :--- | :--- | :--- |
+| [**Shivaraj Konnur**](https://github.com/shivarajknr1997-hub/final) | Professional portfolio source, résumé and case studies | Maintained website reference |
+| [**Portfolio**](https://github.com/shivarajknr1997-hub/portfolio) | Navigation to current portfolio | Clear starting point |
+| [**Corporate Portfolio V14.3**](https://github.com/shivarajknr1997-hub/website-V14) | V14.3 technology-logo ZIP | Historical release archive |
+| [**Portfolio V14**](https://github.com/shivarajknr1997-hub/website) | V14 SEO/logo ZIP | Historical release archive |
+| [**Corporate Portfolio V14 SEO**](https://github.com/shivarajknr1997-hub/latest) | Corporate V14 SEO ZIP | Historical release archive |
+| [**Portfolio HTTPS**](https://github.com/shivarajknr1997-hub/shiva) | HTTPS portfolio ZIP | Historical release archive |
+| [**Portfolio Package Archive**](https://github.com/shivarajknr1997-hub/myrepo) | Earlier compressed portfolio bundles | Historical release archive |
+| [**HC360 Android App**](https://github.com/shivarajknr1997-hub/myhub) | HC360-labeled Android ZIP artifacts | Archived packages; not revalidated |
+
+### Learning placeholders
+
+| Repository | What's inside | Why it matters |
+| :--- | :--- | :--- |
+| [**Git for DevOps**](https://github.com/shivarajknr1997-hub/git-devops) | README only | Git learning reference; no checked-in scripts |
+| [**Reddit-Related Practice Repository**](https://github.com/shivarajknr1997-hub/reddit001) | README only | Historical practice placeholder |
+| [**Helm Learning Repository**](https://github.com/shivarajknr1997-hub/mithuntechnologieshelmrepository) | README only | Helm learning placeholder; see actual chart in Java delivery repo |
+
+*Descriptions are based on the checked-in files. Build/runtime compatibility has not been revalidated for every historical example.*
 
 ## 📊 GitHub activity
 
