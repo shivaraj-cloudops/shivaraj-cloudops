@@ -131,7 +131,7 @@ Start here to understand **what each repository contains, why it exists, and whi
 | [**Kubernetes Node Application Deployment**](https://github.com/shivarajknr1997-hub/shivarajkonnur297.kubernetes) | Deployment, Service and Jenkinsfile | Declarative application delivery |
 | [**Node.js TODO Application**](https://github.com/shivarajknr1997-hub/node-todo-cicd) | Express TODO app, tests, Compose and Jenkinsfile | CI/CD and container build practice |
 | [**Docker Image Engineering**](https://github.com/shivarajknr1997-hub/Dockerfiles) | Dockerfile variants and multi-stage examples | Image construction and container fundamentals |
-| [**Discussion Web App**](https://github.com/shivarajknr1997-hub/reddit-clone-k8s-ingress) | Next.js/Firebase app and Dockerfile | Web application containerization; manifests not included |
+| [**Discussion Web App**](https://github.com/shivarajknr1997-hub/nextjs-firebase-community-app) | Next.js/Firebase app and Dockerfile | Web application containerization; manifests not included |
 | [**ROS & Docker**](https://github.com/shivarajknr1997-hub/ros_docker_demos) | Historical ROS container tutorials | Container networks and distributed components |
 
 ### Application & build engineering
