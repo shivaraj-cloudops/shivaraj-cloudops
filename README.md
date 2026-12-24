@@ -189,7 +189,6 @@ Start here to understand **what each repository contains, why it exists, and whi
 | [**Git Text-file Practice**](https://github.com/shivaraj-cloudops/gitt5) | One tracked text file | Change tracking fundamentals |
 | [**Git Structure Practice**](https://github.com/shivaraj-cloudops/gitrepo01) | Nested tracked sample | Repository layout practice |
 | [**Git Code/Output Practice**](https://github.com/shivaraj-cloudops/git-as-1) | Two text files | Basic change tracking |
-| [**Git Text Practice**](https://github.com/shivaraj-cloudops/jenkins1) | Two tracked sample files | No executable Jenkins pipeline |
 
 *Descriptions are based on the checked-in files. Build/runtime compatibility has not been revalidated for every historical example.*
 
