@@ -136,6 +136,11 @@ Start here to understand **what each repository contains, why it exists, and whi
 | [**Jenkins Delivery Pipeline**](https://github.com/shivarajknr1997-hub/DevOpsFIles) | Historical Jenkinsfile | Build, quality scan, artifact and deployment stages |
 | [**Ansible Tomcat Roles**](https://github.com/shivarajknr1997-hub/AnsibleRoles) | Ansible inventory, roles and playbook | Configuration management and role structure |
 | [**Helm Chart Archive**](https://github.com/shivarajknr1997-hub/mithuntechnolgies) | Packaged web-application chart and index | Helm chart distribution |
+| [**AWS Terraform Lab**](https://github.com/shivarajknr1997-hub/Terraform_Scripts) | Separate VPC, EC2 and EKS examples | Infrastructure-as-code and network security |
+| [**Jenkins, Terraform & Ansible**](https://github.com/shivarajknr1997-hub/jekins-ansible-dynimc-inv) | Validation-only Jenkins pipeline and scoped dynamic inventory | Infrastructure and configuration automation |
+| [**Maven Web Application**](https://github.com/shivarajknr1997-hub/maven-web-application) | Spring MVC WAR, Docker, Kubernetes and CI references | Build and container delivery |
+| [**Legacy Metrics Server**](https://github.com/shivarajknr1997-hub/metrics-server) | Historical Kubernetes manifests | Metrics API and RBAC architecture |
+| [**Java Web Helm Archive**](https://github.com/shivarajknr1997-hub/mithunhelm) | Two packaged charts and index | Helm packaging and distribution |
 
 ### Application & build engineering
 
@@ -155,6 +160,8 @@ Start here to understand **what each repository contains, why it exists, and whi
 | [**Ruby on Rails Demo**](https://github.com/shivarajknr1997-hub/rubyapp) | Dashboard sample and container definitions | Framework configuration and containerization |
 | [**Angular Frontend Starter**](https://github.com/shivarajknr1997-hub/angular-mithuntechnologies) | Angular CLI component and test scaffold | TypeScript application build lifecycle |
 | [**React Website Reference**](https://github.com/shivarajknr1997-hub/QSolutions) | Historical React website frontend | Component structure and frontend packaging |
+| [**Spring Boot User API**](https://github.com/shivarajknr1997-hub/spring-boot-aws-app-main) | Java REST API and configurable MySQL connection | Controller, persistence and external configuration |
+| [**Spring Boot Shopping Cart**](https://github.com/shivarajknr1997-hub/shopping-cart) | Legacy full-stack demo and Docker helper | Application packaging and local authentication |
 
 ### Portfolio & release archives
 
@@ -168,6 +175,8 @@ Start here to understand **what each repository contains, why it exists, and whi
 | [**Portfolio HTTPS**](https://github.com/shivarajknr1997-hub/shiva) | HTTPS portfolio ZIP | Historical release archive |
 | [**Portfolio Package Archive**](https://github.com/shivarajknr1997-hub/myrepo) | Earlier compressed portfolio bundles | Historical release archive |
 | [**HC360 Android App**](https://github.com/shivarajknr1997-hub/myhub) | HC360-labeled Android ZIP artifacts | Archived packages; not revalidated |
+| [**Legacy React Portfolio and API**](https://github.com/shivarajknr1997-hub/shiva-portfolio) | React frontend and Express/MySQL backend | Historical application structure; not active deployment |
+| [**Former Profile Archive**](https://github.com/shivarajknr1997-hub/shivarajkonnur297) | Historic profile activity workflow | Archived profile; current account is maintained separately |
 
 ### Learning placeholders & small practice repositories
 
@@ -179,6 +188,8 @@ Start here to understand **what each repository contains, why it exists, and whi
 | [**Python Git Practice**](https://github.com/shivarajknr1997-hub/vcs2) | One Python practice file | Version control fundamentals |
 | [**Git Text-file Practice**](https://github.com/shivarajknr1997-hub/gitt5) | One tracked text file | Change tracking fundamentals |
 | [**Git Structure Practice**](https://github.com/shivarajknr1997-hub/gitrepo01) | Nested tracked sample | Repository layout practice |
+| [**Git Code/Output Practice**](https://github.com/shivarajknr1997-hub/git-as-1) | Two text files | Basic change tracking |
+| [**Git Text Practice**](https://github.com/shivarajknr1997-hub/jenkins1) | Two tracked sample files | No executable Jenkins pipeline |
 
 *Descriptions are based on the checked-in files. Build/runtime compatibility has not been revalidated for every historical example.*
 
