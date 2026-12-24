@@ -133,6 +133,9 @@ Start here to understand **what each repository contains, why it exists, and whi
 | [**Docker Image Engineering**](https://github.com/shivarajknr1997-hub/Dockerfiles) | Dockerfile variants and multi-stage examples | Image construction and container fundamentals |
 | [**Discussion Web App**](https://github.com/shivarajknr1997-hub/nextjs-firebase-community-app) | Next.js/Firebase app and Dockerfile | Web application containerization; manifests not included |
 | [**ROS & Docker**](https://github.com/shivarajknr1997-hub/ros_docker_demos) | Historical ROS container tutorials | Container networks and distributed components |
+| [**Jenkins Delivery Pipeline**](https://github.com/shivarajknr1997-hub/DevOpsFIles) | Historical Jenkinsfile | Build, quality scan, artifact and deployment stages |
+| [**Ansible Tomcat Roles**](https://github.com/shivarajknr1997-hub/AnsibleRoles) | Ansible inventory, roles and playbook | Configuration management and role structure |
+| [**Helm Chart Archive**](https://github.com/shivarajknr1997-hub/mithuntechnolgies) | Packaged web-application chart and index | Helm chart distribution |
 
 ### Application & build engineering
 
@@ -146,6 +149,12 @@ Start here to understand **what each repository contains, why it exists, and whi
 | [**Static Profile Website**](https://github.com/shivarajknr1997-hub/html) | Static profile template | Static web assets and local hosting |
 | [**Version Control Practice**](https://github.com/shivarajknr1997-hub/version-control-system) | Small Python addition script | Git practice with a simple source file |
 | [**PHP Blog Management System**](https://github.com/shivarajknr1997-hub/my-php-project) | Partial PHP/MySQL blog frontend | Application structure; missing database/includes |
+| [**Flask Task REST API**](https://github.com/shivarajknr1997-hub/Python-Flask-RestAPI) | Python CRUD service and regression tests | API validation and test-driven bug fixes |
+| [**Java Maven Standalone**](https://github.com/shivarajknr1997-hub/maven-standalone-application) | Executable JAR and unit test | Maven compile, test, package lifecycle |
+| [**Ant Enterprise Packaging**](https://github.com/shivarajknr1997-hub/ant-enterprise-application) | Java WAR and EAR build targets | Legacy enterprise artifact packaging |
+| [**Ruby on Rails Demo**](https://github.com/shivarajknr1997-hub/rubyapp) | Dashboard sample and container definitions | Framework configuration and containerization |
+| [**Angular Frontend Starter**](https://github.com/shivarajknr1997-hub/angular-mithuntechnologies) | Angular CLI component and test scaffold | TypeScript application build lifecycle |
+| [**React Website Reference**](https://github.com/shivarajknr1997-hub/QSolutions) | Historical React website frontend | Component structure and frontend packaging |
 
 ### Portfolio & release archives
 
@@ -160,13 +169,16 @@ Start here to understand **what each repository contains, why it exists, and whi
 | [**Portfolio Package Archive**](https://github.com/shivarajknr1997-hub/myrepo) | Earlier compressed portfolio bundles | Historical release archive |
 | [**HC360 Android App**](https://github.com/shivarajknr1997-hub/myhub) | HC360-labeled Android ZIP artifacts | Archived packages; not revalidated |
 
-### Learning placeholders
+### Learning placeholders & small practice repositories
 
 | Repository | What's inside | Why it matters |
 | :--- | :--- | :--- |
 | [**Git for DevOps**](https://github.com/shivarajknr1997-hub/git-devops) | README only | Git learning reference; no checked-in scripts |
 | [**Reddit-Related Practice Repository**](https://github.com/shivarajknr1997-hub/reddit001) | README only | Historical practice placeholder |
 | [**Helm Learning Repository**](https://github.com/shivarajknr1997-hub/mithuntechnologieshelmrepository) | README only | Helm learning placeholder; see actual chart in Java delivery repo |
+| [**Python Git Practice**](https://github.com/shivarajknr1997-hub/vcs2) | One Python practice file | Version control fundamentals |
+| [**Git Text-file Practice**](https://github.com/shivarajknr1997-hub/gitt5) | One tracked text file | Change tracking fundamentals |
+| [**Git Structure Practice**](https://github.com/shivarajknr1997-hub/gitrepo01) | Nested tracked sample | Repository layout practice |
 
 *Descriptions are based on the checked-in files. Build/runtime compatibility has not been revalidated for every historical example.*
 
