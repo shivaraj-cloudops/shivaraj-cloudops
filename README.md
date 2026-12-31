@@ -21,9 +21,9 @@
 
 ## 👋 About me
 
-I am **Shivaraj Konnur**, a Cloud & DevOps Engineer focused on secure cloud infrastructure, automation, continuous delivery, and reliable cloud-native systems.
+I am **Shivaraj Konnur**, a Cloud and DevOps Engineer with **4 years of experience** in AWS, Infrastructure as Code, Kubernetes, CI/CD, GitOps and DevSecOps. My work includes Terraform automation, EKS operations, secure deployments, observability and cloud cost optimization.
 
-- ☁️ Build and automate AWS and Azure infrastructure using Infrastructure as Code.
+- ☁️ Build and automate AWS infrastructure using Infrastructure as Code.
 - ⚙️ Design repeatable CI/CD workflows, container deployments, and GitOps delivery.
 - 🛡️ Focus on security practices, operational visibility, reliability, and cost efficiency.
 - 🤝 Open to **Cloud Engineer, DevOps Engineer, SRE, Platform Engineer and DevSecOps** opportunities in India and remote teams.
@@ -33,8 +33,8 @@ I am **Shivaraj Konnur**, a Cloud & DevOps Engineer focused on secure cloud infr
 <table align="center">
   <tr>
     <td width="33%" align="center"><h2>4 years</h2><strong>Professional experience</strong></td>
-    <td width="33%" align="center"><h2>AWS + Azure</h2><strong>Cloud platforms</strong></td>
-    <td width="33%" align="center"><h2>5</h2><strong>Selected case studies</strong></td>
+    <td width="33%" align="center"><h2>AWS</h2><strong>Cloud platforms</strong></td>
+    <td width="33%" align="center"><h2>2</h2><strong>Featured résumé projects</strong></td>
   </tr>
 </table>
 
@@ -46,14 +46,14 @@ I am **Shivaraj Konnur**, a Cloud & DevOps Engineer focused on secure cloud infr
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws&amp;theme=dark" width="48" height="48" alt="AWS"/>
-  <img src="https://skillicons.dev/icons?i=azure&amp;theme=dark" width="48" height="48" alt="Azure"/>
+
   <img src="https://skillicons.dev/icons?i=terraform&amp;theme=dark" width="48" height="48" alt="Terraform"/>
   <img src="https://skillicons.dev/icons?i=ansible&amp;theme=dark" width="48" height="48" alt="Ansible"/>
   <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="48" height="48" alt="Docker"/>
   <img src="https://skillicons.dev/icons?i=kubernetes&amp;theme=dark" width="48" height="48" alt="Kubernetes"/>
 </p>
 
-AWS · Azure · Terraform · CloudFormation · Ansible · Docker · Kubernetes · Helm
+AWS · Terraform · CloudFormation · OpenTofu · Ansible · Docker · Kubernetes · Helm · Karpenter · HPA
 
 **CI/CD, GitOps & Automation**
 
@@ -68,7 +68,7 @@ AWS · Azure · Terraform · CloudFormation · Ansible · Docker · Kubernetes �
   <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" width="48" height="48" alt="Python"/>
 </p>
 
-Git · GitHub Actions · Jenkins · Argo CD · Linux · Bash · Python
+Git · GitHub · GitHub Actions · Jenkins · AWS CodePipeline · Argo CD · Maven · npm · Bash · Python · YAML
 
 **Observability, Security & Operations**
 
@@ -86,19 +86,18 @@ Git · GitHub Actions · Jenkins · Argo CD · Linux · Bash · Python
 <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&amp;logo=opentelemetry&amp;logoColor=white" alt="OpenTelemetry"/>
 </p>
 
-Prometheus · Grafana · OpenTelemetry · NGINX · DevSecOps · Incident Response · FinOps
+Prometheus · Grafana · OpenTelemetry · ELK Stack · CloudWatch · NGINX Ingress · Trivy · SonarQube · Vault · FinOps · Kubecost
 
 </div>
 
-## 🏗️ Featured engineering portfolio
+## 🏗️ Featured résumé projects
 
-| Case study | Engineering focus |
+| Project | Engineering impact |
 | :--- | :--- |
-| [**AWS infrastructure automation**](https://shivarajkonnur.in/case-studies/aws-infrastructure-automation/) | Terraform, repeatable provisioning, infrastructure operations |
-| [**AWS EKS, DevSecOps & GitOps**](https://shivarajkonnur.in/projects/aws-eks-devsecops-gitops/) | Container platforms, secure delivery, declarative deployment |
-| [**Zero-downtime microservices delivery**](https://shivarajkonnur.in/case-studies/zero-downtime-microservices/) | Release strategies, health checks, safe rollback |
-| [**Observability & incident response**](https://shivarajkonnur.in/case-studies/observability-incident-response/) | Monitoring, troubleshooting, operational reliability |
-| [**Cloud cost & FinOps**](https://shivarajkonnur.in/case-studies/cloud-cost-finops/) | Cost visibility, resource optimization, governance |
+| [**Enterprise AWS EKS Infrastructure & GitOps Platform**](https://shivarajkonnur.in/projects/aws-eks-devsecops-gitops/) | 50% lower provisioning time with Terraform/CloudFormation; GitOps across 15+ microservices; 22% lower monthly compute expenditure with Karpenter, Spot and Kubecost. |
+| [**Secure CI/CD & High-Availability Microservices Platform**](https://shivarajkonnur.in/projects/ai-inference-pipeline/) | Jenkins, GitHub webhooks, Docker, ECR, SonarQube, Trivy and Vault; Kubernetes HPA for inference workloads; 30% lower MTTR through monitoring and alerting. |
+
+*Outcomes are reported in my professional résumé; client infrastructure and source code are not public.*
 
 [**Explore the live portfolio**](https://shivarajkonnur.in/) · [View portfolio source](https://github.com/shivaraj-cloudops/final) · [All case studies](https://github.com/shivaraj-cloudops/final/tree/main/Nexus_Portfolio/site/case-studies)
 
@@ -217,3 +216,4 @@ Interested in secure cloud infrastructure, modern CI/CD, cloud-native platforms 
 <a href="https://shivarajkonnur.in/"><img src="https://img.shields.io/badge/Engineering%20Portfolio-142E4C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"/></a>
 
 </div>
+
