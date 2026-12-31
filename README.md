@@ -70,6 +70,10 @@ AWS · Terraform · CloudFormation · OpenTofu · Ansible · Docker · Kubernete
 
 Git · GitHub · GitHub Actions · Jenkins · AWS CodePipeline · Argo CD · Maven · npm · Bash · Python · YAML
 
+**Operating Systems**
+
+Linux (Amazon Linux, Ubuntu) · Linux System Administration
+
 **Observability, Security & Operations**
 
 <p align="center">
